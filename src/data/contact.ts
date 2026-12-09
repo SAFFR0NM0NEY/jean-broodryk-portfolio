@@ -3,6 +3,7 @@ export interface ContactDetails {
   profiles: readonly { label: string; url: string; description: string }[]
 }
 export const contact: ContactDetails = {
+  email: 'broodrykjl@gmail.com',
   profiles: [
     { label: 'GitHub', url: 'https://github.com/SAFFR0NM0NEY', description: 'Public repositories and software development work.' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/jean-broodryk-034821208/', description: 'Professional profile and connections.' },
@@ -10,5 +11,8 @@ export const contact: ContactDetails = {
   ],
 }
 
-// Set only after the owner supplies and approves a public traditional corporate CV.
-export const cvDocument: { url: string; filename: string } | undefined = undefined
+// Owner-approved public PDF; preserve the original bytes when publishing.
+export const cvDocument: { url: string; filename: string } | undefined = {
+  url: '/Jean_Louis_Broodryk_Public_CV.pdf',
+  filename: 'Jean_Louis_Broodryk_Public_CV.pdf',
+}

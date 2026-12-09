@@ -9,7 +9,7 @@ export const profile = {
 } as const
 
 export interface ProfilePhotograph { src: string; alt: string }
-// Add an owner-approved public photograph only; the layout omits it while unset.
+// Owner has declined a photograph; keep disabled unless explicitly authorised later.
 export const profilePhotograph: ProfilePhotograph | undefined = undefined
 
 // Only owner-approved public content belongs in this module.
@@ -21,7 +21,7 @@ export const sections = [
   { path: '/expertise', label: 'Technical Expertise', description: 'Technical competencies and areas of practice.' },
   { path: '/certifications', label: 'Certifications', description: 'Reviewed professional certifications.' },
   { path: '/education', label: 'Education', description: 'Education and professional development.' },
-  { path: '/cv', label: 'CV', description: 'Professional CV overview for Jean Louis Broodryk. An approved downloadable corporate CV will be added when available.' },
+  { path: '/cv', label: 'CV', description: 'Professional CV overview for Jean Louis Broodryk, with the approved corporate CV available as a PDF download.' },
   { path: '/contact', label: 'Contact', description: 'Approved professional contact options.' },
 ] as const
 

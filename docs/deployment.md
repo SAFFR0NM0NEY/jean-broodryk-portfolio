@@ -37,6 +37,14 @@ Professional link destinations match the approved records. GitHub and Torvanta G
 
 Local evidence is ignored by Git: `test-results/live/acceptance.json` and `test-results/live/<page>-desktop.png` / `<page>-mobile.png`. The accepted application was deployed without source changes; the subsequent Git commit updates documentation only, so no second deployment is necessary.
 
+## V1.1 approved asset integration
+
+Owner approved `public/Jean_Louis_Broodryk_Public_CV.pdf` and the public email `broodrykjl@gmail.com`. The unchanged PDF is configured for download from CV and Home while the web-based CV remains available. Contact retains existing profiles and adds the approved mailto link. The owner declined a photograph; no placeholder is shown.
+
+Approved SHA-256: `6887590dfbff3230d4e3ff8ce297712caa235823e4268eadf6fbd27ae41c991a`.
+
+Independent review covered all 12 pages (rendered and extracted), metadata, link annotations and the embedded Content Credentials provenance attachment. No national identity number, residential address, date of birth, personal telephone number or private reference contacts were found. Source and built PDFs match the approved hash; no master Word document, certificate or other private file was added. Validation passed: lint, TypeScript, 49 unit/component tests, production build and 12 desktop/mobile browser checks, including the downloaded PDF checksum and mailto destination. Firebase configuration is unchanged. Production release details will be recorded after deployment and live acceptance.
+
 ## Remaining items
 
-No release blockers. Photographs, project screenshots, corporate CV PDF, additional verification/demo URLs and email remain optional and unset. The accepted SPA retains generic static social previews for crawlers that do not execute JavaScript. No custom domain was purchased or configured.
+No implementation blockers. Project screenshots and additional verification/demo URLs remain optional and unset; the photograph is disabled by owner choice. The SPA retains generic static social previews for crawlers that do not execute JavaScript. No custom domain was purchased or configured.

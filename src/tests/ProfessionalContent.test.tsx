@@ -39,7 +39,7 @@ describe('approved professional content', () => {
     expect(within(previous[3]).getByText('January 2016 – February 2022')).toBeInTheDocument()
   })
 
-  it.each(['/projects', '/certifications', '/cv'])('keeps %s honest about unavailable content', path => {
+  it.each(['/projects', '/certifications'])('does not show unavailable downloads on %s', path => {
     const main = renderPage(path)
     expect(main.getByRole('heading', { level: 1 })).toBeInTheDocument()
     expect(document.querySelector('a[download]')).toBeNull()

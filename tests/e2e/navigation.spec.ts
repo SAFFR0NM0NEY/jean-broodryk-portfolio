@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test'
 import { sections } from '../../src/data/portfolio'
 import { projects } from '../../src/data/projects'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 
 test('responsive navigation supports all portfolio routes', async ({ page, isMobile }) => {
   await page.goto('/')
@@ -65,7 +67,8 @@ test('remaining pages and project details support responsive review', async ({ p
     await page.goto(`/${route}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
-    await expect(page.locator('a[download], a[href="#"], a[href=""]')).toHaveCount(0)
+    await expect(page.locator('a[href="#"], a[href=""]')).toHaveCount(0)
+    await expect(page.locator('a[download]')).toHaveCount(route === 'cv' ? 1 : 0)
     await page.screenshot({ path: `test-results/${route}-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
   }
   await page.goto('/projects')
@@ -83,6 +86,32 @@ test('remaining pages and project details support responsive review', async ({ p
   await page.goto('/projects/classweave')
   await page.screenshot({ path: `test-results/project-detail-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
   expect(errors).toEqual([])
+})
+
+test('approved CV downloads unchanged and email remains a mailto link', async ({ page, request, isMobile }) => {
+  const expectedHash = '6887590dfbff3230d4e3ff8ce297712caa235823e4268eadf6fbd27ae41c991a'
+  await page.goto('/cv')
+  const link = page.getByRole('link', { name: 'Download approved CV (PDF)' })
+  await expect(link).toHaveAttribute('href', '/Jean_Louis_Broodryk_Public_CV.pdf')
+  const downloadEvent = page.waitForEvent('download')
+  await link.click()
+  const download = await downloadEvent
+  expect(download.suggestedFilename()).toBe('Jean_Louis_Broodryk_Public_CV.pdf')
+  expect(await download.failure()).toBeNull()
+  expect(createHash('sha256').update(readFileSync((await download.path())!)).digest('hex')).toBe(expectedHash)
+  const pdf = await request.get('/Jean_Louis_Broodryk_Public_CV.pdf')
+  expect(pdf.status()).toBe(200)
+  expect(pdf.headers()['content-type']).toContain('application/pdf')
+  expect(createHash('sha256').update(await pdf.body()).digest('hex')).toBe(expectedHash)
+  await expect(page.getByRole('heading', { name: 'Professional profile' })).toBeVisible()
+  await page.screenshot({ path: `test-results/cv-v1.1-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
+  await page.goto('/contact')
+  await expect(page.getByRole('link', { name: 'broodrykjl@gmail.com' })).toHaveAttribute('href', 'mailto:broodrykjl@gmail.com')
+  await expect(page.locator('a[href^="tel:"], form, img')).toHaveCount(0)
+  await page.screenshot({ path: `test-results/contact-v1.1-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
+  await page.goto('/')
+  await expect(page.getByRole('link', { name: 'Download CV (PDF)' })).toBeVisible()
+  await expect(page.locator('img')).toHaveCount(0)
 })
 
 test('static publication assets and metadata are served without a production domain', async ({ request }) => {

@@ -53,3 +53,9 @@ Owner approved all 18 project descriptions. Published the four accepted commits 
 Built locked dependencies from the accepted source and deployed Hosting only. Live URL: https://jean-broodryk-portfolio.web.app. Hosting version `1c60e18e7ec3ce6f`, release `1796821446321000`. Desktop/mobile live acceptance passed all principal routes, 18 project details, filtering, 14 credentials, nested refreshes, metadata, static asset identity and security headers. No private files or optional assets were added. LinkedIn restricts automated link checks; its approved URL remains unchanged.
 
 Updated release documentation only after deployment. No other Firebase project was modified, no paid service or Analytics was enabled, and no application source/configuration redesign was needed. No launch blockers remain; see `docs/deployment.md` for verified details and local evidence paths.
+
+## V1.1 — 9 December 2026
+
+Integrated the supplied public CV PDF without modification and the explicitly approved public email through the existing typed contact configuration. The CV page retains its professional web overview; Home also offers a direct PDF download. Photograph support remains disabled by owner decision. Firebase configuration, navigation, project and certification records are unchanged.
+
+Confirmed the approved SHA-256, reviewed all 12 rendered pages and extracted text, metadata, annotations and embedded Content Credentials. No national identity number, residential address, date of birth, telephone number or private reference contact details were found. The only email is the approved public address. No private master document, original certificate or other personal asset was added. Focused tests cover the exact PDF hash, browser download, mailto link and absence of a photograph.
