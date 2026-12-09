@@ -1,6 +1,8 @@
-# Production release — 9 December 2026
+# Production releases — 9 December 2026
 
 Live URL: **https://jean-broodryk-portfolio.web.app**
+
+Current release: **V1.1**, Hosting version `543a6adbb3317ab2`. The initial-release record below is retained for traceability; current asset and acceptance details appear in the V1.1 section.
 
 | Item | Verified value |
 | --- | --- |
@@ -43,7 +45,19 @@ Owner approved `public/Jean_Louis_Broodryk_Public_CV.pdf` and the public email `
 
 Approved SHA-256: `6887590dfbff3230d4e3ff8ce297712caa235823e4268eadf6fbd27ae41c991a`.
 
-Independent review covered all 12 pages (rendered and extracted), metadata, link annotations and the embedded Content Credentials provenance attachment. No national identity number, residential address, date of birth, personal telephone number or private reference contacts were found. Source and built PDFs match the approved hash; no master Word document, certificate or other private file was added. Validation passed: lint, TypeScript, 49 unit/component tests, production build and 12 desktop/mobile browser checks, including the downloaded PDF checksum and mailto destination. Firebase configuration is unchanged. Production release details will be recorded after deployment and live acceptance.
+Independent review covered all 12 pages (rendered and extracted), metadata, link annotations and the embedded Content Credentials provenance attachment. No national identity number, residential address, date of birth, personal telephone number or private reference contacts were found. Source and built PDFs match the approved hash; no master Word document, certificate or other private file was added. Validation passed: lint, TypeScript, 49 unit/component tests, production build and 12 desktop/mobile browser checks, including the downloaded PDF checksum and mailto destination. Firebase configuration is unchanged.
+
+| V1.1 release item | Verified value |
+| --- | --- |
+| Deployed source commit | `3e622a83681d73b0d9ce08c5deca3905bebb788f` |
+| Pre-deployment CI | [Validate portfolio #3 — passed](https://github.com/SAFFR0NM0NEY/jean-broodryk-portfolio/actions/runs/48340320661) |
+| Hosting version | `543a6adbb3317ab2` |
+| Live release ID | `1796831211220000` |
+| API release time | `2026-12-09T15:46:51.220Z` |
+| Public CV URL | https://jean-broodryk-portfolio.web.app/Jean_Louis_Broodryk_Public_CV.pdf |
+| Billing after deployment | Disabled; Spark retained |
+
+Live desktop and mobile browser acceptance passed the actual downloaded PDF and HTTP response SHA-256, approved mailto destination, all nine navigation routes, 18 project detail pages, category filtering, nested refresh, all 14 certifications and responsive widths. No runtime errors or photograph placeholders were found. The web CV remains intact. Local evidence is in ignored `test-results/live-v1.1/acceptance.json`, with CV/contact desktop/mobile screenshots beside it. The final follow-up commit records verified release documentation only and does not require another deployment.
 
 ## Remaining items
 
