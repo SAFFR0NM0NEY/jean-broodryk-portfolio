@@ -1,6 +1,11 @@
 export const profile = {
   name: 'Jean Louis Broodryk',
   title: 'Software Engineer & Cloud Professional',
+  country: 'South Africa',
+  links: [
+    { label: 'GitHub', url: 'https://github.com/SAFFR0NM0NEY' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/jean-broodryk-034821208/' },
+  ],
 } as const
 
 // Only owner-approved public content belongs in this module.
@@ -15,3 +20,21 @@ export const sections = [
   { path: '/cv', label: 'CV', description: 'A downloadable curriculum vitae will be available after review.' },
   { path: '/contact', label: 'Contact', description: 'Approved professional contact options.' },
 ] as const
+
+export const introduction = 'Independent software development, application architecture, cloud infrastructure and commercial technology solutions.'
+
+export const summary = [
+  'I develop software applications, business systems and cloud-based solutions, with a background in IT infrastructure, technical support and software development.',
+  'My work includes full-stack web applications, desktop software, database architecture and independently developed software products. I am also a co-owner and Software Development Lead at Torvanta Global, where I am responsible for software development and technical operations.',
+] as const
+
+export const specialisations = [
+  'Software engineering and application architecture',
+  'Full-stack web development',
+  'Cloud computing and Microsoft Azure',
+  'Database engineering',
+  'Desktop application development',
+  'DevOps and development infrastructure',
+] as const
+
+export const professionalContext = '14 completed technology certifications. Paid, part-time IT experience began in January 2016; structured independent and commercial software development began in 2025.'

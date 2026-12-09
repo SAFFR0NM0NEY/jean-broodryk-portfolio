@@ -38,6 +38,6 @@ export function Shell() {
       </div>
     </header>
     <main id="main-content" ref={mainRef} tabIndex={-1} className="container main-content"><Outlet /></main>
-    <footer className="site-footer"><div className="container footer-content"><span>{profile.name}</span><span>Professional portfolio · In development</span></div></footer>
+    <footer className="site-footer"><div className="container footer-content"><span>{profile.name} · {profile.country}</span><nav className="profile-links" aria-label="Professional profiles">{profile.links.map(link => <a key={link.label} href={link.url}>{link.label}</a>)}</nav><span>Professional portfolio · In development</span></div></footer>
   </div>
 }

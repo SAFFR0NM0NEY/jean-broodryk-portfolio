@@ -1,15 +1,17 @@
 import { Link } from 'react-router'
-import { profile } from '../data/portfolio'
+import { introduction, professionalContext, profile, specialisations, summary } from '../data/portfolio'
 
 export function HomePage() {
-  return <div className="stack page-entry">
+  return <div className="section-stack page-entry">
     <section className="hero" aria-labelledby="home-heading">
-      <p className="eyebrow">Professional portfolio</p>
+      <p className="eyebrow">Professional portfolio · {profile.country}</p>
       <h1 id="home-heading">{profile.name}</h1>
       <p className="hero-title">{profile.title}</p>
-      <p className="intro">Experience, technical expertise and selected work. This portfolio is being prepared with reviewed professional content.</p>
-      <div className="actions"><Link className="button" to="/projects">Explore projects <span aria-hidden="true">→</span></Link><Link className="text-link" to="/about">About Jean</Link></div>
+      <p className="intro">{introduction}</p>
+      <div className="actions"><Link className="button" to="/projects">Explore projects <span aria-hidden="true">→</span></Link><Link className="text-link" to="/experience">Professional experience</Link></div>
     </section>
-    <section className="panel" aria-labelledby="foundation-heading"><p className="eyebrow">Portfolio status</p><h2 id="foundation-heading">A foundation for the work ahead.</h2><p>The navigation and application structure are ready. Professional experience, projects, qualifications and a downloadable CV will be added after review.</p></section>
+    <section className="content-section" aria-labelledby="summary-heading"><h2 id="summary-heading">Software development, grounded in IT experience.</h2><div className="prose">{summary.map(paragraph => <p key={paragraph}>{paragraph}</p>)}<Link className="text-link" to="/about">More about my background →</Link></div></section>
+    <section className="panel" aria-labelledby="specialisations-heading"><h2 id="specialisations-heading">Primary technical specialisations</h2><ul className="specialisations content-list">{specialisations.map(item => <li key={item}>{item}</li>)}</ul></section>
+    <section className="content-section" aria-labelledby="development-heading"><h2 id="development-heading">Professional development</h2><div className="prose"><p>{professionalContext}</p><div className="actions"><Link className="text-link" to="/certifications">Certifications</Link><Link className="text-link" to="/cv">CV</Link></div><p className="supporting-note">Certification details and a downloadable CV are in preparation.</p></div></section>
   </div>
 }

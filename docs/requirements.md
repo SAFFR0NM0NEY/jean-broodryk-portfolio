@@ -12,8 +12,12 @@ Present Jean Louis Broodryk as a Software Engineer & Cloud Professional to emplo
 - Desktop/mobile browser checks for navigation, keyboard access and overflow.
 - Concise repository, requirements, architecture and progress documentation.
 
+## Phase 2 acceptance criteria
+
+Home, About and Professional Experience use only the approved professional brief. Separate concurrent independent/business activities from formal employment; retain reverse chronological order for previous roles. Distinguish paid part-time IT experience since January 2016 from structured software development since 2025. State that the RPL application awaits assessment feedback, without implying awarded credits or a degree. Include approved GitHub/LinkedIn links, six specialisations and functional links to the remaining placeholders. No CV or certificate PDFs are included. Preserve the stack, design tokens, accessibility and Phase 1 navigation.
+
 ## Future content and boundaries
 
-Future phases will add approved experience, projects and demonstrations, technical competencies, certifications, education, a downloadable CV and professional contact options.
+Future phases will add projects and demonstrations, technical competencies, certification details, education, a downloadable CV and professional contact options.
 
-Phase 1 excludes backend services, databases, authentication, administration dashboards, hosting resources, deployment and purchases. No unrelated repository or product changes. No commits or pushes without approval. Private records, certificate documents, master CV, confidential evidence, client data, secrets and proprietary code must remain outside this public repository.
+Both phases exclude backend services, databases, authentication, administration dashboards, hosting resources, deployment and purchases. No unrelated repository or product changes. Phase 2 authorises separate local foundation and core-content commits; remote pushes remain prohibited. Private records, certificate documents, master CV, confidential evidence, client data, secrets and proprietary code must remain outside this public repository.

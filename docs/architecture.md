@@ -6,6 +6,8 @@ React with strict TypeScript and Vite provides a small client-side application. 
 
 `src/data/portfolio.ts` holds approved identity and typed route metadata. Shared placeholders avoid inventing professional content. Add dedicated content modules and views as reviewed content requires them. No state library or CMS abstraction is needed.
 
+Phase 2 adds typed experience entries with explicit concurrent/current-employment/previous-employment groups and structured About sections. Dedicated Home, About and Experience views use these modules; other routes retain shared placeholders. PageHeader standardises section introductions. A simple editorial layout and dated experience rows keep longer content readable without new dependencies. Approved profile links live in the shared footer.
+
 ## Visual system and accessibility
 
 CSS custom properties define the verified palette and spacing scale. Container, stack, panel and action primitives support reuse. Inter is first in a local system font stack; no external font request is needed. The approved name and title provide the identity.

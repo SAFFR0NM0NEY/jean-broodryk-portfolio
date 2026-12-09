@@ -1,6 +1,6 @@
 # Jean Louis Broodryk — Professional Digital Portfolio
 
-A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. Phase 1 establishes the application foundation; professional content awaits owner review.
+A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. Home, About and Professional Experience contain owner-supplied public content. Other sections remain honest development placeholders.
 
 ## Development
 
@@ -54,4 +54,4 @@ Add only owner-reviewed public content. Exclude identity documents, private cont
 
 Firebase Hosting is planned for a later phase. No resources, deployment configuration or deployment have been created. Future hosting must configure SPA fallback to `index.html` for direct routes.
 
-See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Do not commit or push without owner approval.
+See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). The owner authorised local Phase 1 and Phase 2 commits. Remote pushes and publication still await review.
