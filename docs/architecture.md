@@ -10,6 +10,10 @@ Phase 2 adds typed experience entries with explicit concurrent/current-employmen
 
 ## Visual system and accessibility
 
+Phases 3–4 replace remaining placeholders with typed project, expertise, certification, education and contact registers. Project slugs drive detail routes; category filters use query parameters and native pressed buttons. Optional screenshots, source/demo URLs, responsibilities and case-study sections are rendered only when provided. Missing project-specific responsibilities remain explicitly undocumented rather than inferred. Four project source repositories and one corporate public website are approved; no other source/demo controls are shown.
+
+ISO calendar dates keep credential expiry comparisons independent of parsing offsets. Validity includes the expiry day, using the Africa/Johannesburg calendar; dates format in English with UTC to avoid day shifts. This indicates recorded validity only, not provider verification. Official verification links are optional. The CV page reuses existing professional data with an unset optional PDF asset; contact supports an unset email. No dependencies or external services were added.
+
 CSS custom properties define the verified palette and spacing scale. Container, stack, panel and action primitives support reuse. Inter is first in a local system font stack; no external font request is needed. The approved name and title provide the identity.
 
 Semantic landmarks, a skip link, visible focus, one primary heading per route, active links and a mobile disclosure button establish baseline accessibility. Route changes update the title and focus main content. Escape closes the mobile menu and returns focus to its button. No animation is introduced. This foundation does not replace a full accessibility audit.

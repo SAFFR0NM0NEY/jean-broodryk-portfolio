@@ -1,6 +1,6 @@
 # Jean Louis Broodryk — Professional Digital Portfolio
 
-A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. Home, About and Professional Experience contain owner-supplied public content. Other sections remain honest development placeholders.
+A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. All nine sections contain owner-supplied professional content. The 18-project inventory remains local for publication review.
 
 ## Development
 
@@ -31,10 +31,10 @@ Before browser testing, run `npm run build` and `npx playwright install chromium
 
 ```text
 src/components/   Shared shell and navigation
-src/pages/        Route views and placeholders
+src/pages/        Professional content and project detail views
 src/styles/       Design tokens and layout primitives
 src/data/         Typed, approved public content
-src/utils/        Reserved shared utilities
+src/utils/        Calendar date formatting and credential validity
 src/assets/       Reserved approved assets
 src/tests/        Unit and interaction tests
 tests/e2e/        Production-build browser checks
@@ -46,12 +46,14 @@ React, TypeScript, Vite, React Router and standard CSS keep the application stra
 
 ## Navigation
 
-Home (`/`), About (`/about`), Professional Experience (`/experience`), Projects (`/projects`), Technical Expertise (`/expertise`), Certifications (`/certifications`), Education (`/education`), CV (`/cv`) and Contact (`/contact`). Unknown routes provide a return-home link.
+Home (`/`), About (`/about`), Professional Experience (`/experience`), Projects (`/projects`), Technical Expertise (`/expertise`), Certifications (`/certifications`), Education (`/education`), CV (`/cv`) and Contact (`/contact`). Project details use `/projects/:slug`; category filters persist in the URL. Unknown routes provide a return-home link.
 
 ## Public content and hosting
 
-Add only owner-reviewed public content. Exclude identity documents, private contact records, confidential evidence, client data, proprietary source code, secrets, private certificates and the master CV. CV downloads and contact options await review.
+Add only owner-reviewed public content. Exclude identity documents, private contact records, confidential evidence, client data, proprietary source code, secrets, private certificates and the master CV. Client/employer project names and descriptions await publication approval. Only four approved project repositories and the corporate public website are linked.
+
+Content lives in `src/data/`. Certification validity uses recorded ISO expiry dates, inclusive of the expiry day in South Africa; provider verification remains separate and optional. Add only supplied official verification URLs. No certificate PDFs or project screenshots are included. The web CV is available; its optional PDF configuration in `src/data/contact.ts` must remain unset until the owner supplies an approved traditional corporate CV asset. An optional approved email can be added there as well.
 
 Firebase Hosting is planned for a later phase. No resources, deployment configuration or deployment have been created. Future hosting must configure SPA fallback to `index.html` for direct routes.
 
-See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). The owner authorised local Phase 1 and Phase 2 commits. Remote pushes and publication still await review.
+See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Local implementation commits are authorised through Phases 3–4. Remote pushes and publication still await review.

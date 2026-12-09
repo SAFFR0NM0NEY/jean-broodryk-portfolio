@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test'
 import { sections } from '../../src/data/portfolio'
+import { projects } from '../../src/data/projects'
 
 test('responsive navigation supports all portfolio routes', async ({ page, isMobile }) => {
   await page.goto('/')
@@ -54,4 +55,31 @@ test('skip link and mobile escape support keyboard navigation', async ({ page, i
     await expect(menu).toBeFocused()
     await expect(menu).toHaveAttribute('aria-expanded', 'false')
   }
+})
+
+test('remaining pages and project details support responsive review', async ({ page, isMobile }) => {
+  const errors: string[] = []
+  page.on('pageerror', error => errors.push(error.message))
+  for (const route of ['projects', 'expertise', 'certifications', 'education', 'cv', 'contact']) {
+    await page.goto(`/${route}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    await expect(page.locator('a[download], a[href="#"], a[href=""]')).toHaveCount(0)
+    await page.screenshot({ path: `test-results/${route}-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
+  }
+  await page.goto('/projects')
+  await page.getByRole('button', { name: 'Commercial', exact: true }).focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('article')).toHaveCount(7)
+  await page.reload()
+  await expect(page.getByRole('article')).toHaveCount(7)
+  for (const project of projects) {
+    await page.goto(`/projects/${project.slug}`)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(project.name)
+    await expect(page.locator('a[download]')).toHaveCount(0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  }
+  await page.goto('/projects/classweave')
+  await page.screenshot({ path: `test-results/project-detail-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
+  expect(errors).toEqual([])
 })

@@ -25,3 +25,15 @@ The owner authorised separate local commits for these phases. Remote pushes, pub
 ## Recommended next phase
 
 Review public-facing core content, then supply approved project summaries, technical expertise, certification details and education content for the remaining sections. Review a redacted public CV and approved contact options separately before adding them. Hosting requires a later instruction.
+
+## Phases 3–4 — 9 December 2026
+
+Verified accepted baseline commits `a87caaa` and `fb52951` and a clean working tree. Implemented Projects, Technical Expertise, Certifications, Education, CV and Contact, plus project detail routes. Core pages and navigation remain intact; the Home note now accurately identifies only the PDF CV as unavailable.
+
+Added typed registers containing 18 projects (10 independent, seven commercial, one institutional), 14 unique completed certifications, 11 expertise categories, education and contact settings. Project category filtering persists in the URL. Details support optional screenshots, responsibilities, case studies and approved links. Four public application repositories and the supplied corporate website are linked; no fake demos or download buttons are rendered. Credential validity is derived from recorded expiry dates in South Africa, inclusive of the expiry day, and is explicitly distinct from provider verification.
+
+Validation: ESLint, TypeScript, 43 unit/component tests and production build pass. Eight desktop/mobile Playwright checks cover original functionality, every detail route, filtering and reload, keyboard use, horizontal overflow, unavailable controls and browser errors. All six new pages were visually inspected at desktop/mobile sizes, with screenshots under ignored `test-results/` using `<route>-desktop.png` and `<route>-mobile.png`; a sample detail is captured as `project-detail-<size>.png`. No dependencies, services or hosting resources were added.
+
+Outstanding inputs: approved traditional corporate CV PDF, optional approved email, official credential verification URLs, approved project screenshots, project-specific responsibilities and additional case studies. Client/employer project names and descriptions still need owner publication review. Unspecified project development states and academic details remain explicitly unconfirmed. No implementation blockers; no push or deployment is authorised.
+
+Next: review this local inventory and wording, supply optional public assets and missing details, and approve publication separately before any remote push or hosting work.

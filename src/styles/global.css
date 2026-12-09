@@ -27,7 +27,7 @@
 .page-header h1 { max-width: 22ch; }
 .content-section { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr); gap: var(--space-4); }
 .content-section h2 { max-width: 23ch; }
-.prose { display: grid; gap: var(--space-3); min-width: 0; }
+.prose { display: grid; gap: var(--space-3); min-width: 0; align-content: start; }
 .content-list { margin: 0; padding-left: 1.25rem; color: var(--text-primary); max-width: 70ch; }
 .content-list li { padding-left: .25rem; margin-block: .5rem; }
 .content-list li::marker { color: var(--accent); }
@@ -50,6 +50,25 @@
   .section-navigation { margin-top: 0; }
 }
 * { box-sizing: border-box; }
+.directory-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.directory-grid article { align-content: start; }
+.directory-grid .eyebrow { margin: 0; font-size: .7rem; }
+h3 { color: var(--text-highlight); font-size: 1.15rem; line-height: 1.4; margin: 0; font-weight: 600; }
+.record-meta { display: grid; gap: var(--space-2); margin: 0; }
+.record-meta dt { font-size: .8rem; color: var(--text-secondary); }
+.record-meta dd { margin: 0; }
+.validity { color: var(--accent); font-size: .9rem; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-1); border: 0; padding: 0; margin: 0; }
+.filters legend { padding: 0; margin-bottom: var(--space-2); }
+.filters button { border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); color: var(--text-primary); padding: .65rem 1rem; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); color: var(--background); border-color: var(--accent); }
+.skill-directory { columns: 2; column-gap: var(--space-4); }
+.skill-directory li { break-inside: avoid; }
+.project-image { max-width: 100%; height: auto; }
+@media (max-width: 47.99rem) {
+  .directory-grid { grid-template-columns: minmax(0, 1fr); }
+  .skill-directory { columns: 1; }
+}
 body { margin: 0; min-width: 320px; line-height: 1.65; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: var(--accent); text-underline-offset: .25em; }

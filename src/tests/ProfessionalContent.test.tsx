@@ -41,7 +41,7 @@ describe('approved professional content', () => {
 
   it.each(['/projects', '/certifications', '/cv'])('keeps %s honest about unavailable content', path => {
     const main = renderPage(path)
-    expect(main.getByRole('heading', { name: 'Content in preparation' })).toBeInTheDocument()
+    expect(main.getByRole('heading', { level: 1 })).toBeInTheDocument()
     expect(document.querySelector('a[download]')).toBeNull()
   })
 })

@@ -16,8 +16,12 @@ Present Jean Louis Broodryk as a Software Engineer & Cloud Professional to emplo
 
 Home, About and Professional Experience use only the approved professional brief. Separate concurrent independent/business activities from formal employment; retain reverse chronological order for previous roles. Distinguish paid part-time IT experience since January 2016 from structured software development since 2025. State that the RPL application awaits assessment feedback, without implying awarded credits or a degree. Include approved GitHub/LinkedIn links, six specialisations and functional links to the remaining placeholders. No CV or certificate PDFs are included. Preserve the stack, design tokens, accessibility and Phase 1 navigation.
 
-## Future content and boundaries
+## Phases 3–4 acceptance criteria
 
-Future phases will add projects and demonstrations, technical competencies, certification details, education, a downloadable CV and professional contact options.
+Implement Projects, Technical Expertise, Certifications, Education, CV and Contact while preserving the core pages. Exactly 18 project records (10 independent, seven commercial, one institutional), category filters and individual detail routes. Exactly 14 unique completed certification records, with recorded date-based validity distinct from provider verification. Preserve supplied competency qualifications and academic status limitations. Support optional project assets, official verification links, approved CV PDF and approved email without inventing or exposing unavailable controls.
 
-Both phases exclude backend services, databases, authentication, administration dashboards, hosting resources, deployment and purchases. No unrelated repository or product changes. Phase 2 authorises separate local foundation and core-content commits; remote pushes remain prohibited. Private records, certificate documents, master CV, confidential evidence, client data, secrets and proprietary code must remain outside this public repository.
+## Publication boundaries
+
+Project records form the local review inventory. Client and employer project names/descriptions require owner publication approval. Four confirmed public application repositories receive source links; only the supplied corporate website receives a public website link. No dedicated template demonstration is available. No confidential screenshots, operational data, certificate PDFs or private CV files are included.
+
+All phases to date exclude backend services, databases, authentication, administration dashboards, hosting resources, deployment and purchases. No unrelated repository or product changes. The owner authorises one local commit for combined Phases 3–4 after validation; remote pushes remain prohibited. Private records, certificate documents, master CV, confidential evidence, client data, secrets and proprietary code must remain outside this public repository.
