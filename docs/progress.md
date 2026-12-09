@@ -45,3 +45,11 @@ Verified the three accepted commits and clean baseline. Added optional portrait 
 Reviewed source, production output and 67 historical blobs from the three unpublished commits, including commit identity privacy. No mandatory sensitive-data removal was found. Eight commercial/institutional project entries still require publication approval; their presence in `6132ad6` is documented, so any withheld content needs a history-aware remediation decision before push. No history was rewritten. Exact findings, essential approvals, optional assets and metadata/hosting limits are recorded in `docs/publication-readiness.md`.
 
 Validation passed: lint, types, 46 unit/component tests, 10 browser checks, production build and whitespace checks. Reviewed desktop/mobile page presentation and core tablet layouts. There are no implementation blockers. Await content/publication approval and separate hosting destination/deployment instructions.
+
+## Phases 7A–7B — 9 December 2026
+
+Owner approved all 18 project descriptions. Published the four accepted commits to GitHub without force or history rewriting; workflow run `48302061495` passed. Then verified clean, synchronised source at `cc458df5cc1aacedfaa71e9102019dc21b78e310` and created the dedicated Firebase project `jean-broodryk-portfolio` (Jean Broodryk Portfolio). Verified the CLI account has project ownership, billing is disabled (Spark), and the default Hosting site belongs to that exact project.
+
+Built locked dependencies from the accepted source and deployed Hosting only. Live URL: https://jean-broodryk-portfolio.web.app. Hosting version `1c60e18e7ec3ce6f`, release `1796821446321000`. Desktop/mobile live acceptance passed all principal routes, 18 project details, filtering, 14 credentials, nested refreshes, metadata, static asset identity and security headers. No private files or optional assets were added. LinkedIn restricts automated link checks; its approved URL remains unchanged.
+
+Updated release documentation only after deployment. No other Firebase project was modified, no paid service or Analytics was enabled, and no application source/configuration redesign was needed. No launch blockers remain; see `docs/deployment.md` for verified details and local evidence paths.

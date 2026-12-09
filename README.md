@@ -1,6 +1,8 @@
 # Jean Louis Broodryk — Professional Digital Portfolio
 
-A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. All nine sections contain owner-supplied professional content. The 18-project inventory remains local for publication review.
+Live portfolio: **[jean-broodryk-portfolio.web.app](https://jean-broodryk-portfolio.web.app)**
+
+A responsive portfolio for a Software Engineer & Cloud Professional, intended for employers, recruiters, freelance clients and business partners. All nine sections and all 18 project descriptions are approved for public release.
 
 ## Development
 
@@ -50,10 +52,10 @@ Home (`/`), About (`/about`), Professional Experience (`/experience`), Projects 
 
 ## Public content and hosting
 
-Add only owner-reviewed public content. Exclude identity documents, private contact records, confidential evidence, client data, proprietary source code, secrets, private certificates and the master CV. Client/employer project names and descriptions await publication approval. Only four approved project repositories and the corporate public website are linked.
+Add only owner-reviewed public content. Exclude identity documents, private contact records, confidential evidence, client data, proprietary source code, secrets, private certificates and the master CV. All existing project names and descriptions were approved in Phase 7A; this does not authorise confidential client or employer records. Only four approved project repositories and the corporate public website are linked.
 
 Content lives in `src/data/`. Certification validity uses recorded ISO expiry dates, inclusive of the expiry day in South Africa; provider verification remains separate and optional. Add only supplied official verification URLs. No certificate PDFs or project screenshots are included. The web CV is available; its optional PDF configuration in `src/data/contact.ts` must remain unset until the owner supplies an approved traditional corporate CV asset. An optional approved email can be added there as well.
 
-Local `firebase.json` prepares static Firebase Hosting from `dist/` with SPA fallback to `index.html`. No live project is selected, no Firebase resources exist for this task and nothing has been deployed. Read the [publication readiness review](docs/publication-readiness.md) for remaining approvals, asset settings, metadata limitations and hosting preparation.
+`firebase.json` serves the Vite `dist/` build through static Firebase Hosting with SPA fallback to `index.html`. The first release is live on the dedicated `jean-broodryk-portfolio` project, on the no-cost Spark plan with billing disabled. No backend services or Analytics were enabled. See [deployment details](docs/deployment.md) for release identity, verified behavior and the explicit Hosting-only command. The earlier [publication readiness review](docs/publication-readiness.md) records asset settings and metadata limitations.
 
-See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Local implementation commits are authorised through Phases 5–6. Remote pushes and publication still await review.
+See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Phase 7A authorised GitHub publication; Phase 7B authorised the dedicated Spark Hosting release and deployment documentation. Future changes must continue to respect public-content and no-paid-services restrictions.

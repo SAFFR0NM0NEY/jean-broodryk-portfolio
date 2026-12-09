@@ -1,5 +1,7 @@
 # Publication readiness — 9 December 2026
 
+Historical preparation review. The owner approved all 18 project descriptions in Phase 7A, GitHub publication completed, and Phase 7B deployed the accepted implementation to [the live portfolio](https://jean-broodryk-portfolio.web.app). See [current deployment details](deployment.md). The pending approvals and local-only hosting statements below describe the earlier review stage, not current blockers.
+
 ## Ready locally
 
 All nine pages, 18 project records and 14 certifications remain functional. Profile photograph, corporate CV PDF, project screenshots/captions, certification verification URLs, contact email and live/demo links are optional typed fields. Unset assets produce no image containers or download/demo controls. Only supplied approved links are present; no documents or photographs were copied or generated.

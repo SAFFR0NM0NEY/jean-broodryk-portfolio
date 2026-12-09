@@ -1,5 +1,7 @@
 # Project requirements
 
+Current release authority: Phase 7A approved all existing project descriptions and GitHub publication. Phase 7B authorised one dedicated Spark Firebase Hosting project, Hosting-only production deployment, live verification and documentation publication. These permissions supersede the historical local-only restrictions below. Paid services, unrelated-project changes and unapproved private assets remain excluded. Current production details are in [deployment.md](deployment.md).
+
 Present Jean Louis Broodryk as a Software Engineer & Cloud Professional to employers, recruiters, freelance clients and business partners.
 
 ## Phase 1 acceptance criteria
