@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { profile, sections } from '../data/portfolio'
-import { projects } from '../data/projects'
+import { updatePageMetadata } from '../utils/metadata'
 
 export function Shell() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -10,9 +10,7 @@ export function Shell() {
   const previousPath = useRef(location.pathname)
 
   useEffect(() => {
-    const section = sections.find(item => item.path === location.pathname)
-    const project = projects.find(item => `/projects/${item.slug}` === location.pathname)
-    document.title = `${project?.name ?? section?.label ?? 'Page not found'} | ${profile.name}`
+    updatePageMetadata(location.pathname)
     if (previousPath.current !== location.pathname) {
       mainRef.current?.focus()
       window.scrollTo(0, 0)

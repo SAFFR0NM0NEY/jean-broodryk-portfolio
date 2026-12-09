@@ -1,9 +1,11 @@
 import { Link } from 'react-router'
-import { introduction, professionalContext, profile, specialisations, summary } from '../data/portfolio'
+import { introduction, professionalContext, profile, profilePhotograph, specialisations, summary } from '../data/portfolio'
+import { ProfileImage } from '../components/ProfileImage'
 
 export function HomePage() {
   return <div className="section-stack page-entry">
     <section className="hero" aria-labelledby="home-heading">
+      <ProfileImage photograph={profilePhotograph} />
       <p className="eyebrow">Professional portfolio · {profile.country}</p>
       <h1 id="home-heading">{profile.name}</h1>
       <p className="hero-title">{profile.title}</p>

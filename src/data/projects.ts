@@ -11,9 +11,10 @@ export interface Project {
   status: string
   responsibilities?: readonly string[]
   capabilities: readonly string[]
-  screenshots?: readonly { src: string; alt: string }[]
+  screenshots?: readonly { src: string; alt: string; caption?: string }[]
   sourceUrl?: string
   liveUrl?: string
+  demoUrl?: string
   caseStudy?: readonly { title: string; text: string }[]
 }
 

@@ -8,16 +8,20 @@ export const profile = {
   ],
 } as const
 
+export interface ProfilePhotograph { src: string; alt: string }
+// Add an owner-approved public photograph only; the layout omits it while unset.
+export const profilePhotograph: ProfilePhotograph | undefined = undefined
+
 // Only owner-approved public content belongs in this module.
 export const sections = [
-  { path: '/', label: 'Home', description: 'Professional portfolio overview.' },
+  { path: '/', label: 'Home', description: 'Jean Louis Broodryk — Software Engineer & Cloud Professional in South Africa. Software development, application architecture and cloud infrastructure.' },
   { path: '/about', label: 'About', description: 'Professional profile and career direction.' },
   { path: '/experience', label: 'Professional Experience', description: 'Career history and professional contributions.' },
   { path: '/projects', label: 'Projects', description: 'Selected software projects and live demonstrations.' },
   { path: '/expertise', label: 'Technical Expertise', description: 'Technical competencies and areas of practice.' },
   { path: '/certifications', label: 'Certifications', description: 'Reviewed professional certifications.' },
   { path: '/education', label: 'Education', description: 'Education and professional development.' },
-  { path: '/cv', label: 'CV', description: 'A downloadable curriculum vitae will be available after review.' },
+  { path: '/cv', label: 'CV', description: 'Professional CV overview for Jean Louis Broodryk. An approved downloadable corporate CV will be added when available.' },
   { path: '/contact', label: 'Contact', description: 'Approved professional contact options.' },
 ] as const
 

@@ -22,6 +22,7 @@ test('core pages remain readable and present approved content', async ({ page, i
   for (const route of ['/', '/about', '/experience']) {
     await page.goto(route)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', await page.title())
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
     await page.screenshot({ path: `test-results/${route === '/' ? 'home' : route.slice(1)}-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
     if (!isMobile) {
@@ -82,4 +83,14 @@ test('remaining pages and project details support responsive review', async ({ p
   await page.goto('/projects/classweave')
   await page.screenshot({ path: `test-results/project-detail-${isMobile ? 'mobile' : 'desktop'}.png`, fullPage: true })
   expect(errors).toEqual([])
+})
+
+test('static publication assets and metadata are served without a production domain', async ({ request }) => {
+  const response = await request.get('/')
+  const html = await response.text()
+  expect(html).toContain('property="og:title"')
+  expect(html).toContain('name="robots" content="index, follow"')
+  expect(html).not.toContain('property="og:url"')
+  expect((await request.get('/favicon.svg')).status()).toBe(200)
+  expect(await (await request.get('/robots.txt')).text()).toContain('Allow: /')
 })

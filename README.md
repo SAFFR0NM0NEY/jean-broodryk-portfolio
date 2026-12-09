@@ -54,6 +54,6 @@ Add only owner-reviewed public content. Exclude identity documents, private cont
 
 Content lives in `src/data/`. Certification validity uses recorded ISO expiry dates, inclusive of the expiry day in South Africa; provider verification remains separate and optional. Add only supplied official verification URLs. No certificate PDFs or project screenshots are included. The web CV is available; its optional PDF configuration in `src/data/contact.ts` must remain unset until the owner supplies an approved traditional corporate CV asset. An optional approved email can be added there as well.
 
-Firebase Hosting is planned for a later phase. No resources, deployment configuration or deployment have been created. Future hosting must configure SPA fallback to `index.html` for direct routes.
+Local `firebase.json` prepares static Firebase Hosting from `dist/` with SPA fallback to `index.html`. No live project is selected, no Firebase resources exist for this task and nothing has been deployed. Read the [publication readiness review](docs/publication-readiness.md) for remaining approvals, asset settings, metadata limitations and hosting preparation.
 
-See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Local implementation commits are authorised through Phases 3–4. Remote pushes and publication still await review.
+See [requirements](docs/requirements.md), [architecture](docs/architecture.md) and [progress](docs/progress.md). Local implementation commits are authorised through Phases 5–6. Remote pushes and publication still await review.

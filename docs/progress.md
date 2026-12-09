@@ -37,3 +37,11 @@ Validation: ESLint, TypeScript, 43 unit/component tests and production build pas
 Outstanding inputs: approved traditional corporate CV PDF, optional approved email, official credential verification URLs, approved project screenshots, project-specific responsibilities and additional case studies. Client/employer project names and descriptions still need owner publication review. Unspecified project development states and academic details remain explicitly unconfirmed. No implementation blockers; no push or deployment is authorised.
 
 Next: review this local inventory and wording, supply optional public assets and missing details, and approve publication separately before any remote push or hosting work.
+
+## Phases 5–6 — 9 December 2026
+
+Verified the three accepted commits and clean baseline. Added optional portrait rendering, project screenshot captions and distinct optional demonstration URLs; existing PDF, email and verification settings remain unset. Added default and route-specific metadata, favicon and indexing support, plus Hosting-only `firebase.json` targeting `dist` with SPA rewrites. No project was selected, SDK/tooling added, missing assets copied/generated or remote operations performed.
+
+Reviewed source, production output and 67 historical blobs from the three unpublished commits, including commit identity privacy. No mandatory sensitive-data removal was found. Eight commercial/institutional project entries still require publication approval; their presence in `6132ad6` is documented, so any withheld content needs a history-aware remediation decision before push. No history was rewritten. Exact findings, essential approvals, optional assets and metadata/hosting limits are recorded in `docs/publication-readiness.md`.
+
+Validation passed: lint, types, 46 unit/component tests, 10 browser checks, production build and whitespace checks. Reviewed desktop/mobile page presentation and core tablet layouts. There are no implementation blockers. Await content/publication approval and separate hosting destination/deployment instructions.

@@ -65,6 +65,9 @@ h3 { color: var(--text-highlight); font-size: 1.15rem; line-height: 1.4; margin:
 .skill-directory { columns: 2; column-gap: var(--space-4); }
 .skill-directory li { break-inside: avoid; }
 .project-image { max-width: 100%; height: auto; }
+.project-figure { margin: 0; }
+.project-figure figcaption { color: var(--text-secondary); margin-top: var(--space-1); font-size: .875rem; }
+.profile-image { display: block; width: 10rem; height: 10rem; object-fit: cover; border-radius: var(--radius); margin-bottom: var(--space-4); }
 @media (max-width: 47.99rem) {
   .directory-grid { grid-template-columns: minmax(0, 1fr); }
   .skill-directory { columns: 1; }

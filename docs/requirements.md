@@ -22,6 +22,8 @@ Implement Projects, Technical Expertise, Certifications, Education, CV and Conta
 
 ## Publication boundaries
 
+Phases 5–6 prepare optional assets, consistent presentation, titles/descriptions/social metadata, favicon and indexing, a proportionate source/build/unpublished-history privacy review and local static Firebase Hosting configuration. No live project may be selected or created. One local commit is authorised after validation; no remote push, history rewrite or deployment is authorised. Missing optional assets do not block a first release.
+
 Project records form the local review inventory. Client and employer project names/descriptions require owner publication approval. Four confirmed public application repositories receive source links; only the supplied corporate website receives a public website link. No dedicated template demonstration is available. No confidential screenshots, operational data, certificate PDFs or private CV files are included.
 
 All phases to date exclude backend services, databases, authentication, administration dashboards, hosting resources, deployment and purchases. No unrelated repository or product changes. The owner authorises one local commit for combined Phases 3–4 after validation; remote pushes remain prohibited. Private records, certificate documents, master CV, confidential evidence, client data, secrets and proprietary code must remain outside this public repository.
